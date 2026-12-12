@@ -1,9 +1,250 @@
+<!--
+  github.com/katrate — profile README
+  Theme: terminal / hacker · no emoji · pure monospace
+  To publish: create a repo named exactly "katrate" and push this file as README.md
+-->
 
+```
+$ ./boot.sh --profile katrate
+[ 0.001 ] checking permissions ........... ok
+[ 0.014 ] mounting /dev/skills ............ ok
+[ 0.032 ] loading stack: ts py rs c++ go .. ok
+[ 0.087 ] spawning terminal ............... ok
+[ 0.119 ] glitch filter ................... ok
+[ 0.120 ] pr0f1l3 l04d3d. welcome back, katrate.
+$ _
+```
 
-<h2>技術スタック</h2>
+```
+██╗  ██╗ █████╗ ████████╗██████╗  █████╗ ████████╗███████╗
+██║ ██╔╝██╔══██╗╚══██╔══╝██╔══██╗██╔══██╗╚══██╔══╝██╔════╝
+█████╔╝ ████████║   ██║   ███████╔╝███████║   ██║   █████╗  
+██╔═██╗ ██╔══██║   ██║   ██╔══██╗██╔══██║   ██║   ██╔══╝  
+██║  ██╗██║  ██║   ██║   ██║  ██╗██║  ██║   ██║   ███████╗
+╚═╝  ╚═╝╚═╝  ╚═╝   ╚═╝   ╚═╝  ╚═╝╚═╝  ╚═╝   ╚═╝   ╚══════╝
+```
 
-![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Lua](https://img.shields.io/badge/lua-%232C2D72.svg?style=for-the-badge&logo=lua&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Bun](https://img.shields.io/badge/Bun-%23000000.svg?style=for-the-badge&logo=bun&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Three js](https://img.shields.io/badge/threejs-black?style=for-the-badge&logo=three.js&logoColor=white) ![Tauri](https://img.shields.io/badge/tauri-%2324C8DB.svg?style=for-the-badge&logo=tauri&logoColor=%23FFFFFF) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![WebGL](https://img.shields.io/badge/WebGL-990000?logo=webgl&logoColor=white&style=for-the-badge) ![Electron.js](https://img.shields.io/badge/Electron-191970?style=for-the-badge&logo=Electron&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![Krita](https://img.shields.io/badge/Krita-203759?style=for-the-badge&logo=krita&logoColor=EEF37B) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white) ![GitLab CI](https://img.shields.io/badge/gitlab%20CI-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white) ![Unreal Engine](https://img.shields.io/badge/unrealengine-%23313131.svg?style=for-the-badge&logo=unrealengine&logoColor=white) ![AMD](https://img.shields.io/badge/AMD-%23000000.svg?style=for-the-badge&logo=amd&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens)
+**k4tr4t3** — sm4ll g0d, sm4ll w0rld. i m4ke c0mputers d0 wh4t i w4nt.
 
+```
+────────────────────────────────────────────────────
+  status: online      mode: shipping      shell: powershell
+────────────────────────────────────────────────────
+```
 
+```
+$ ls
+about/   stack/   skills/   interests/   setup/   projects/   contact/   fun_facts/
+```
 
+## `$ whoami`
+<sub>自己紹介 — ABOUT</sub>
 
+```
+$ whoami
+katrate
+
+$ cat about.txt
+I build things that run close to the metal and things that run in
+the browser — compilers, TUIs, notes apps, ephemeral file sharers.
+Mostly TypeScript / Rust / C++, always inside a terminal.
+Known on GitHub as: "can't remember how to study".
+```
+
+## `$ cat stack/languages.txt`
+<sub>言語 — LANGUAGES</sub>
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=flat-square)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Lua](https://img.shields.io/badge/Lua-2C2D72?style=flat-square&logo=lua&logoColor=white)
+![C](https://img.shields.io/badge/C-444444?style=flat-square&logo=c&logoColor=A8B9CC)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white)
+
+## `$ cat stack/frameworks.txt`
+<sub>フレームワーク — FRAMEWORKS & RUNTIMES</sub>
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
+![Bun](https://img.shields.io/badge/Bun-000000?style=flat-square&logo=bun&logoColor=white)
+![Electron](https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white)
+![Tauri](https://img.shields.io/badge/Tauri-24C8DB?style=flat-square&logo=tauri&logoColor=white)
+![PyQt6](https://img.shields.io/badge/PyQt6-41CD52?style=flat-square&logo=qt&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+
+## `$ cat stack/mobile.txt`
+<sub>モバイル — MOBILE</sub>
+
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![React Native](https://img.shields.io/badge/React%20Native-61DAFB?style=flat-square&logo=react&logoColor=black)
+
+## `$ cat stack/game_dev.txt`
+<sub>ゲーム開発 — GAME DEV</sub>
+
+![Unity](https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white)
+![Unreal Engine](https://img.shields.io/badge/Unreal%20Engine-0E1128?style=flat-square&logo=unrealengine&logoColor=white)
+
+## `$ cat stack/data_ml.txt`
+<sub>データ分析 — DATA & ML</sub>
+
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+
+## `$ cat stack/ai.txt`
+<sub>人工知能 — AI & LLMS</sub>
+
+![OpenCode](https://img.shields.io/badge/OpenCode-2F2F2F?style=flat-square&logo=opencode&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-191919?style=flat-square&logo=anthropic&logoColor=white)
+![OpenAI API](https://img.shields.io/badge/OpenAI%20API-412991?style=flat-square)
+![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering-8A63D2?style=flat-square)
+![LLM Agents](https://img.shields.io/badge/LLM%20Agents-10B981?style=flat-square)
+
+## `$ cat stack/design.txt`
+<sub>デザイン — DESIGN & MOTION</sub>
+
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+![Blender](https://img.shields.io/badge/Blender-F5792A?style=flat-square&logo=blender&logoColor=white)
+
+## `$ cat stack/tools.txt`
+<sub>ツール — TOOLS & PLATFORMS</sub>
+
+![Git](https://img.shields.io/badge/Git-F05033?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![GitLab CI](https://img.shields.io/badge/GitLab%20CI-FC6D26?style=flat-square&logo=gitlab&logoColor=white)
+![npm](https://img.shields.io/badge/npm-CB3837?style=flat-square&logo=npm&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
+![CLI / Terminal](https://img.shields.io/badge/CLI%20%2F%20Terminal-4D4D4D?style=flat-square)
+
+## `$ cat stack/databases.txt`
+<sub>データベース — DATABASES</sub>
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Neon](https://img.shields.io/badge/Neon-001E2B?style=flat-square&logo=neon&logoColor=00E599)
+
+## `$ cat stack/deploy.txt`
+<sub>デプロイ — DEPLOY</sub>
+
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
+
+## `$ cat stack/devops.txt`
+<sub>環境 — DEVOPS & OS</sub>
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square)
+![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-4D4D4D?style=flat-square)
+
+## `$ cat skills/soft.txt`
+<sub>スキル — SOFT SKILLS</sub>
+
+![Problem Solving](https://img.shields.io/badge/Problem%20Solving-6C5CE7?style=flat-square)
+![Self--Learning](https://img.shields.io/badge/Self--Learning-00B894?style=flat-square)
+![Debugging](https://img.shields.io/badge/Debugging-E17055?style=flat-square)
+![Fast Learner](https://img.shields.io/badge/Fast%20Learner-0984E3?style=flat-square)
+
+## `$ cat interests.txt`
+<sub>趣味 — INTERESTS & HOBBIES</sub>
+
+![Valorant](https://img.shields.io/badge/Valorant-EE3D47?style=flat-square&logo=valorant&logoColor=white)
+![Formula 1](https://img.shields.io/badge/Formula%201-E10600?style=flat-square)
+![Music](https://img.shields.io/badge/Music-1DB954?style=flat-square&logo=spotify&logoColor=white)
+![Anime](https://img.shields.io/badge/Anime-2E2E2E?style=flat-square&logo=crunchyroll&logoColor=F47521)
+![Movies & TV](https://img.shields.io/badge/Movies%20%26%20TV-221F1F?style=flat-square&logo=netflix&logoColor=E50914)
+![3am coding](https://img.shields.io/badge/3am%20coding-8A63D2?style=flat-square)
+
+```
+$ cat games.txt
+now playing : Valorant  (DΛRKサンダー#BROKE)
+favorites   : Elden Ring, Resident Evil 7, The Last of Us,
+              Cyberpunk 2077, Spider-Man 2, Black Myth: Wukong,
+              Red Dead Redemption 2
+```
+
+## `$ neofetch`
+<sub>開発環境 — MY SETUP</sub>
+
+```
+$ neofetch --off
+OS         : Windows
+Shell      : PowerShell
+Terminal   : Windows Terminal
+IDE        : Antigravity
+Runtimes   : Node.js / Bun
+Agents     : OpenCode
+Hardware   : AMD
+Theme      : monospace / dark
+```
+
+## `$ ls projects/`
+<sub>制作物 — FEATURED PROJECTS</sub>
+
+| project | description | stack |
+| --- | --- | --- |
+| **[blazeshare](https://github.com/katrate/blazeshare)** | Instant ephemeral file sharing — nothing stored, instant transfer | `JavaScript` |
+| **[notie](https://github.com/katrate/notie)** | Notes app: editor, kanban boards, PDF reader, whiteboard, tables, audio/video notes, dashboard | `TypeScript` |
+| **[palimpsest](https://github.com/katrate/palimpsest)** | Git-inspired versioned snapshot browser with a professional TUI — track, browse, compare, restore | `Rust` |
+| **[katlans](https://github.com/katrate/katlans)** | Programming language compiler: `.kl` → C → binary, with built-in ML, finance, game, UI and VIS modules | `C` |
+| **[streamsync](https://github.com/katrate/streamsync)** | Synchronized group music player for Android, iOS, Windows, macOS and Web | `JavaScript` |
+| **[MyCloud](https://github.com/katrate/MyCloud)** | Cloud project — EDIT: add your one-liner here | `TypeScript` |
+
+## `$ cat contact.txt`
+<sub>連絡先 — SOCIALS</sub>
+
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:me@katrate.is-a.dev)
+[![Website](https://img.shields.io/badge/Website-0D1117?style=flat-square)](https://katrate.is-a.dev)
+[![Steam](https://img.shields.io/badge/Steam-1B2838?style=flat-square&logo=steam&logoColor=white)](https://steamcommunity.com/profiles/76561198672362154/)
+![Discord](https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white)
+![Epic Games](https://img.shields.io/badge/Epic%20Games-0E1111?style=flat-square&logo=epicgames&logoColor=white)
+
+```
+$ cat handles.txt
+email   : me@katrate.is-a.dev
+site    : katrate.is-a.dev
+steam   : _katrate_
+discord : kathith_op
+epic    : kat_set
+```
+
+## `$ cat fun_facts.txt`
+<sub>豆知識 — FUN FACTS</sub>
+
+```
+$ cat fun_facts.txt
+> "can't remember how to study" — official GitHub bio, verified
+> writes a programming language when bored (.kl -> C -> binary)
+> ships apps that store nothing on purpose (blazeshare)
+> productivity spikes at 03:00 (see: commit history)
+> F1 fan — watches telemetry for fun
+> anime + music = build mode
+> debugger of choice: the terminal, obviously
+```
+
+```
+  /\_/\
+ ( o.o )
+  > ^ <
+ /|   |\
+(_|   |_)
+```
+
+## `$ cat quote.txt`
+<sub>名言 — QUOTE</sub>
+
+> "At some point you touched a computer and the computer did what you wanted, you made it do what you wanted it to do and you realized that you were a God... a small God in a very small world"
+>
+> — Robert C. Martin
