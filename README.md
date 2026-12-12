@@ -167,28 +167,21 @@ Known on GitHub as: "can't remember how to study".
 ![Movies & TV](https://img.shields.io/badge/Movies%20%26%20TV-221F1F?style=flat-square&logo=netflix&logoColor=E50914)
 ![3am coding](https://img.shields.io/badge/3am%20coding-8A63D2?style=flat-square)
 
-```
-$ cat games.txt
-now playing : Valorant  (DΛRKサンダー#BROKE)
-favorites   : Elden Ring, Resident Evil 7, The Last of Us,
-              Cyberpunk 2077, Spider-Man 2, Black Myth: Wukong,
-              Red Dead Redemption 2
-```
+**now playing:** ![Valorant](https://img.shields.io/badge/Valorant-D%CE%9BRK%E3%82%B5%E3%83%B3%E3%83%80%E3%83%BC%23BROKE-EE3D47?style=flat-square&logo=valorant&logoColor=white)
 
-## `$ neofetch`
+**favorites:** ![Elden Ring](https://img.shields.io/badge/Elden%20Ring-C8AA6E?style=flat-square) ![Resident Evil 7](https://img.shields.io/badge/Resident%20Evil%207-B3001E?style=flat-square) ![The Last of Us](https://img.shields.io/badge/The%20Last%20of%20Us-5C6E3F?style=flat-square) ![Cyberpunk 2077](https://img.shields.io/badge/Cyberpunk%202077-FCEE09?style=flat-square) ![Spider-Man 2](https://img.shields.io/badge/Spider--Man%202-E23636?style=flat-square) ![Black Myth Wukong](https://img.shields.io/badge/Black%20Myth%20Wukong-C9A227?style=flat-square) ![RDR2](https://img.shields.io/badge/RDR2-C9302B?style=flat-square)
+
+## `$ cat setup.txt`
 <sub>開発環境 — MY SETUP</sub>
 
-```
-$ neofetch --off
-OS         : Windows
-Shell      : PowerShell
-Terminal   : Windows Terminal
-IDE        : Antigravity
-Runtimes   : Node.js / Bun
-Agents     : OpenCode
-Hardware   : AMD
-Theme      : monospace / dark
-```
+![OS](https://img.shields.io/badge/OS-Windows-0078D6?style=flat-square)
+![Shell](https://img.shields.io/badge/Shell-PowerShell-5391FE?style=flat-square)
+![Terminal](https://img.shields.io/badge/Terminal-Windows%20Terminal-4D4D4D?style=flat-square)
+![IDE](https://img.shields.io/badge/IDE-Antigravity-4285F4?style=flat-square)
+![Runtime](https://img.shields.io/badge/Runtime-Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
+![Runtime](https://img.shields.io/badge/Runtime-Bun-000000?style=flat-square&logo=bun&logoColor=white)
+![Agent](https://img.shields.io/badge/Agent-OpenCode-2F2F2F?style=flat-square&logo=opencode&logoColor=white)
+![Hardware](https://img.shields.io/badge/Hardware-AMD-ED1C00?style=flat-square&logo=amd&logoColor=white)
 
 ## `$ ls projects/`
 <sub>制作物 — FEATURED PROJECTS</sub>
@@ -205,20 +198,11 @@ Theme      : monospace / dark
 ## `$ cat contact.txt`
 <sub>連絡先 — SOCIALS</sub>
 
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:me@katrate.is-a.dev)
-[![Website](https://img.shields.io/badge/Website-0D1117?style=flat-square)](https://katrate.is-a.dev)
-[![Steam](https://img.shields.io/badge/Steam-1B2838?style=flat-square&logo=steam&logoColor=white)](https://steamcommunity.com/profiles/76561198672362154/)
-![Discord](https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white)
-![Epic Games](https://img.shields.io/badge/Epic%20Games-0E1111?style=flat-square&logo=epicgames&logoColor=white)
-
-```
-$ cat handles.txt
-email   : me@katrate.is-a.dev
-site    : katrate.is-a.dev
-steam   : _katrate_
-discord : kathith_op
-epic    : kat_set
-```
+[![Email](https://img.shields.io/badge/Email-me%40katrate.is--a.dev-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:me@katrate.is-a.dev)
+[![Website](https://img.shields.io/badge/Website-katrate.is--a.dev-0D1117?style=flat-square)](https://katrate.is-a.dev)
+![Discord](https://img.shields.io/badge/Discord-kathith__op-5865F2?style=flat-square&logo=discord&logoColor=white)
+[![Steam](https://img.shields.io/badge/Steam-__katrate__-1B2838?style=flat-square&logo=steam&logoColor=white)](https://steamcommunity.com/profiles/76561198672362154/)
+![Epic Games](https://img.shields.io/badge/Epic%20Games-kat__set-0E1111?style=flat-square&logo=epicgames&logoColor=white)
 
 ## `$ cat fun_facts.txt`
 <sub>豆知識 — FUN FACTS</sub>
