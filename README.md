@@ -5,17 +5,6 @@
 -->
 
 ```
-$ ./boot.sh --profile katrate
-[ 0.001 ] checking permissions ........... ok
-[ 0.014 ] mounting /dev/skills ............ ok
-[ 0.032 ] loading stack: ts py rs c++ go .. ok
-[ 0.087 ] spawning terminal ............... ok
-[ 0.119 ] glitch filter ................... ok
-[ 0.120 ] pr0f1l3 l04d3d. welcome back, katrate.
-$ _
-```
-
-```
 ██╗  ██╗ █████╗ ████████╗██████╗  █████╗ ████████╗███████╗
 ██║ ██╔╝██╔══██╗╚══██╔══╝██╔══██╗██╔══██╗╚══██╔══╝██╔════╝
 █████╔╝ ████████║   ██║   ███████╔╝███████║   ██║   █████╗  
@@ -25,17 +14,6 @@ $ _
 ```
 
 **k4tr4t3** — sm4ll g0d, sm4ll w0rld. i m4ke c0mputers d0 wh4t i w4nt.
-
-```
-────────────────────────────────────────────────────
-  status: online      mode: shipping      shell: powershell
-────────────────────────────────────────────────────
-```
-
-```
-$ ls
-about/   stack/   skills/   interests/   setup/   projects/   contact/   fun_facts/
-```
 
 ## `$ whoami`
 <sub>自己紹介 — ABOUT</sub>
@@ -175,12 +153,19 @@ Known on GitHub as: "can't remember how to study".
 <sub>開発環境 — MY SETUP</sub>
 
 ![OS](https://img.shields.io/badge/OS-Windows-0078D6?style=flat-square)
+
 ![Shell](https://img.shields.io/badge/Shell-PowerShell-5391FE?style=flat-square)
+
 ![Terminal](https://img.shields.io/badge/Terminal-Windows%20Terminal-4D4D4D?style=flat-square)
+
 ![IDE](https://img.shields.io/badge/IDE-Antigravity-4285F4?style=flat-square)
+
 ![Runtime](https://img.shields.io/badge/Runtime-Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
+
 ![Runtime](https://img.shields.io/badge/Runtime-Bun-000000?style=flat-square&logo=bun&logoColor=white)
+
 ![Agent](https://img.shields.io/badge/Agent-OpenCode-2F2F2F?style=flat-square&logo=opencode&logoColor=white)
+
 ![Hardware](https://img.shields.io/badge/Hardware-AMD-ED1C00?style=flat-square&logo=amd&logoColor=white)
 
 ## `$ ls projects/`
@@ -199,24 +184,14 @@ Known on GitHub as: "can't remember how to study".
 <sub>連絡先 — SOCIALS</sub>
 
 [![Email](https://img.shields.io/badge/Email-me%40katrate.is--a.dev-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:me@katrate.is-a.dev)
+
 [![Website](https://img.shields.io/badge/Website-katrate.is--a.dev-0D1117?style=flat-square)](https://katrate.is-a.dev)
+
 ![Discord](https://img.shields.io/badge/Discord-kathith__op-5865F2?style=flat-square&logo=discord&logoColor=white)
+
 [![Steam](https://img.shields.io/badge/Steam-__katrate__-1B2838?style=flat-square&logo=steam&logoColor=white)](https://steamcommunity.com/profiles/76561198672362154/)
+
 ![Epic Games](https://img.shields.io/badge/Epic%20Games-kat__set-0E1111?style=flat-square&logo=epicgames&logoColor=white)
-
-## `$ cat fun_facts.txt`
-<sub>豆知識 — FUN FACTS</sub>
-
-```
-$ cat fun_facts.txt
-> "can't remember how to study" — official GitHub bio, verified
-> writes a programming language when bored (.kl -> C -> binary)
-> ships apps that store nothing on purpose (blazeshare)
-> productivity spikes at 03:00 (see: commit history)
-> F1 fan — watches telemetry for fun
-> anime + music = build mode
-> debugger of choice: the terminal, obviously
-```
 
 ```
   /\_/\
