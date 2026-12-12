@@ -7,9 +7,9 @@
 ```
 ██╗  ██╗ █████╗ ████████╗██████╗  █████╗ ████████╗███████╗
 ██║ ██╔╝██╔══██╗╚══██╔══╝██╔══██╗██╔══██╗╚══██╔══╝██╔════╝
-█████╔╝ ████████║   ██║   ███████╔╝███████║   ██║   █████╗  
+█████╔╝ ███████║   ██║   ██████╔╝███████║   ██║   █████╗  
 ██╔═██╗ ██╔══██║   ██║   ██╔══██╗██╔══██║   ██║   ██╔══╝  
-██║  ██╗██║  ██║   ██║   ██║  ██╗██║  ██║   ██║   ███████╗
+██║  ██╗██║  ██║   ██║   ██║  ██║██║  ██║   ██║   ███████╗
 ╚═╝  ╚═╝╚═╝  ╚═╝   ╚═╝   ╚═╝  ╚═╝╚═╝  ╚═╝   ╚═╝   ╚══════╝
 ```
 
@@ -191,7 +191,7 @@ Known on GitHub as: "can't remember how to study".
 
 [![Steam](https://img.shields.io/badge/Steam-__katrate__-1B2838?style=flat-square&logo=steam&logoColor=white)](https://steamcommunity.com/profiles/76561198672362154/)
 
-![Epic Games](https://img.shields.io/badge/Epic%20Games-kat__set-0E1111?style=flat-square&logo=epicgames&logoColor=white)
+[![Epic Games](https://img.shields.io/badge/Epic%20Games-kat__set-0E1111?style=flat-square&logo=epicgames&logoColor=white)](https://store.epicgames.com/u/2f8ad6867b4046689d1e0d9dcad21713)
 
 ```
   /\_/\
